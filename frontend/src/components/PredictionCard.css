@@ -1,0 +1,74 @@
+.prediction-card {
+    margin-top: 40px;
+    padding: 30px 40px;
+    text-align: center;
+
+    background: white;
+    border-radius: 24px;
+
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+
+    animation: fade 0.5s ease;
+}
+
+.prediction-card h1 {
+    font-size: 72px;
+    color: #2563eb;
+    margin: 15px 0 10px;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.prediction-card h2 {
+    color: #374151;
+    font-size: 22px;
+    font-weight: 600;
+    margin-top: 10px;
+}
+
+.prediction-card h3 {
+    font-size: 32px;
+    margin: 10px 0 15px;
+    font-weight: 600;
+}
+
+.prediction-card p {
+    color: #6b7280;
+    font-size: 22px;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+/* AI Tips Box */
+.prediction-card div {
+    margin-top: 25px;
+    padding: 20px;
+    background: #f8fafc;
+    border-radius: 18px;
+    text-align: left;
+}
+
+.prediction-card ul {
+    margin-top: 15px;
+    padding-left: 28px;
+}
+
+.prediction-card li {
+    margin: 10px 0;
+    font-size: 20px;
+    color: #4b5563;
+    line-height: 1.5;
+}
+
+@keyframes fade {
+
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
